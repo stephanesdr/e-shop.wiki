@@ -1,22 +1,19 @@
-# Feature: Admin dashboard
+**Feature: Admin dashboard**  
 
-##   Scenario: access dashboard
+Scenario: access dashboard  
 
-    As a login Admin
+    As a login Admin  
+    I want to have access to a dashboard  
+    Given I am login like an Admin  
+    When I am on home page  
+    And click on profile button  
+    And click on a button dashboard  
+    Then I'm redirected to dashboard  
 
+Scenario: add item  
 
-
-    As a login Admin
-    I want to have access to a dashboard
-    Given I am login like an Admin
-    When I am on home page
-    And click on profile button
-    And click on a button dashboard
-    Then I'm redirected to dashboard
-
-Scenario: add item
-    As a login Admin
-    I want to add an item
+    As a login Admin  
+    I want to add an item  
     Given I am on the dashboard
     When I click on "add new item" button
     Then I'm redirected to new item page
@@ -25,7 +22,8 @@ Scenario: add item
     Then I'm redirected to the "item_show" page
     And I see "Item added" notice
 
-Scenario: edit item
+Scenario: edit item  
+
     As a login Admin
     I want to edit an item
     Given I am on the dashboard
@@ -37,6 +35,7 @@ Scenario: edit item
     And I see "Item updated" notice
 
 Scenario: delete item
+
     As a login Admin
     I want to delete an item
     Given I am on the dashboard
@@ -47,6 +46,7 @@ Scenario: delete item
     And I see "Item deleted" or "Item not deleted" notice
 
 Scenario: edit order
+
     As a login Admin
     I want to edit an order
     Given I am on the dashboard
@@ -58,6 +58,7 @@ Scenario: edit order
     And I see "Order updated" notice
 
 Scenario: delete order
+
     As a login Admin
     I want to delete an order
     Given I am on the dashboard
@@ -68,6 +69,7 @@ Scenario: delete order
     And I see "Order deleted" or "Order not deleted" notice
 
 Scenario: edit user
+
     As a login Admin
     I want to edit a user
     Given I am on the dashboard
@@ -78,7 +80,8 @@ Scenario: edit user
     Then I'm redirected to the "order_user" page
     And I see "User updated" notice
 
-Scenario: delete userer
+Scenario: delete user
+
     As a login Admin
     I want to delete a user
     Given I am on the dashboard
