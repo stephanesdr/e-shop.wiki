@@ -1,4 +1,4 @@
-
+**DEVISE**
 
 **# Feature : LOGIN**
 
@@ -7,10 +7,30 @@
 
 [Forgot password #02](...)
 
+
 ***
 **# Feature : SIGN UP**
 
 [User registration #03](...)
+
+[Confirmable user #04](...)
+
+***
+**# Feature : EDITING ACCOUNT**
+
+[User account editing #05](...)
+
+***
+**# Feature : DELETE ACCOUNT**
+
+[User account deleted #06](...)
+
+
+____________________________________
+**LANDING PAGE**
+
+**# Feature : 
+
 
 
 
