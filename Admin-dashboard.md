@@ -1,4 +1,4 @@
-**Feature: Admin dashboard**  
+Feature: Admin dashboard  
 
 Scenario: access dashboard  
 
