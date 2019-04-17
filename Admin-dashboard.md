@@ -1,6 +1,11 @@
 Feature: Admin dashboard
 
-Scenario: access dashboard
+  Scenario: access dashboard
+
+    As a login Admin
+
+
+
     As a login Admin
     I want to have access to a dashboard
     Given I am login like an Admin
