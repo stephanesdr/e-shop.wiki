@@ -1,4 +1,4 @@
-Feature: Display elements
+Feature: See product information
 
   Scenario: User login or not
 
