@@ -11,3 +11,4 @@
     And click on "Login"
     Then I'm logged in
     And I see "You are now logged in." notice
+
