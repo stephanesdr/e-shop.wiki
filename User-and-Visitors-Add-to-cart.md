@@ -3,9 +3,7 @@ Feature: Add to cart
 Scenario: User and Visitors can add to cart
 
 
-
-
-      As a user or a visitor
+    As a user or a visitor
     I want to get the selected product in my cart
     Because I expect to buy it soon
     When I select the product
