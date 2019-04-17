@@ -31,12 +31,12 @@ ____________________________________
 
 **# Feature : NAVBAR**
 
-[User navigation #07](...)
+[User navigation links profile and cart #07](...)
 
 ***
 **# Feature : NAVBAR CATEGORY**
 
-[Display all categories #08](...)
+[Display all categories of the products #08](...)
 
 ***
 **# Feature : PRODUCTS**
@@ -46,6 +46,11 @@ ____________________________________
 
 [Display our products most sold #10](...)
 
+
+***
+**# Feature : FOOTER**
+
+[Display links relative to the website #11](...)
 
 
 
