@@ -1,4 +1,4 @@
-**DEVISE**
+**USER / DEVISE**
 
 **# Feature : LOGIN**
 
@@ -26,15 +26,14 @@
 [User account deleted #06](...)
 
 
-____________________________________
 **LANDING PAGE**
 
-**# Feature : NAVBAR**
+**# Feature : NAVBAR USER**
 
 [User navigation links DEVISE feature and CART feature #07](...)
 
 ***
-**# Feature : NAVBAR CATEGORY**
+**# Feature : NAVBAR PRODUCT**
 
 [Display all categories of the products #08](...)
 
@@ -54,6 +53,7 @@ ____________________________________
 
 
 
+***
 **CART**
 
 **# Feature : User cart**
