@@ -1,6 +1,6 @@
-Feature: Admin dashboard
+# Feature: Admin dashboard
 
-  Scenario: access dashboard
+##   Scenario: access dashboard
 
     As a login Admin
 
