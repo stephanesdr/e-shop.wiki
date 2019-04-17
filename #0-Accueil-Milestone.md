@@ -29,7 +29,23 @@
 ____________________________________
 **LANDING PAGE**
 
-**# Feature : 
+**# Feature : NAVBAR**
+
+[User navigation #07](...)
+
+***
+**# Feature : NAVBAR CATEGORY**
+
+[Display all categories #08](...)
+
+***
+**# Feature : PRODUCTS**
+
+[Display new product star #09](...)
+
+
+[Display our products most sold #10](...)
+
 
 
 
