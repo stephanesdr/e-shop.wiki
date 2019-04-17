@@ -1,4 +1,6 @@
-**USER / DEVISE**
+**USER**
+
+**DEVISE**
 
 **# Feature : LOGIN**
 
@@ -25,31 +27,39 @@
 
 [User account deleted #06](...)
 
+***
+**PROFILE**
+
+**# Feature : USER INFOS**
+
+[Editing profile informations #07](...)
+
+
 
 **LANDING PAGE**
 
 **# Feature : NAVBAR USER**
 
-[User navigation links DEVISE feature and CART feature #07](...)
+[User navigation links DEVISE feature and CART feature #08](...)
 
 ***
 **# Feature : NAVBAR PRODUCT**
 
-[Display all categories of the products #08](...)
+[Display all categories of the products #09](...)
 
 ***
 **# Feature : PRODUCTS**
 
-[Display new product star #09](...)
+[Display new product star #10](...)
 
 
-[Display our products most sold #10](...)
+[Display our products most sold #11](...)
 
 
 ***
 **# Feature : FOOTER**
 
-[Display links relative to the website #11](...)
+[Display links relative to the website #12](...)
 
 
 
@@ -58,9 +68,9 @@
 
 **# Feature : User cart**
 
-[User add somes products #12](...)
+[User add somes products #13](...)
 
-[Favorite product list #13](...)
+[Favorite product list #14](...)
 
 
 
