@@ -31,7 +31,7 @@ ____________________________________
 
 **# Feature : NAVBAR**
 
-[User navigation links profile and cart #07](...)
+[User navigation links DEVISE feature and CART feature #07](...)
 
 ***
 **# Feature : NAVBAR CATEGORY**
@@ -54,6 +54,13 @@ ____________________________________
 
 
 
+**CART**
+
+**# Feature : User cart**
+
+[User add somes products #12](...)
+
+[Favorite product list #13](...)
 
 
 
