@@ -1,0 +1,11 @@
+Feature: Display elements
+
+  Scenario: User login or not
+
+    As a user or a visitor
+    I want to see a product page
+    Because I want to see its informations
+    When I go on landing page
+    And select a category
+    And select a product in the selected category
+    Then I can see the product information
