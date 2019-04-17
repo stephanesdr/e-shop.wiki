@@ -1,6 +1,6 @@
-Feature: Add to cart
+# Feature: Add to cart
 
-Scenario: User and Visitors can add to cart
+## Scenario: User and Visitors can add to cart
 
 
     As a user or a visitor
