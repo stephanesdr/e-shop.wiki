@@ -2,7 +2,7 @@
 Feature: Admin dashboard 
 ``` 
 
-```` go
+``` go
 Scenario: access dashboard  
 
     As a login Admin  
@@ -15,7 +15,7 @@ Scenario: access dashboard
 ```
 
 ``` go
-Scenario: add item  
+Scenario: add Item  
 
     As a login Admin  
     I want to add an item  
@@ -29,7 +29,7 @@ Scenario: add item
 ```
 
 ``` go
-Scenario: edit item  
+Scenario: edit Item  
 
     As a login Admin
     I want to edit an item
@@ -43,7 +43,7 @@ Scenario: edit item
 ```
 
 ``` go
-Scenario: delete item
+Scenario: delete Item
 
     As a login Admin
     I want to delete an item
@@ -56,7 +56,7 @@ Scenario: delete item
 ```
 
 ``` go
-Scenario: edit order
+Scenario: edit Order
 
     As a login Admin
     I want to edit an order
@@ -70,7 +70,7 @@ Scenario: edit order
 ```
 
 ``` go
-Scenario: delete order
+Scenario: delete Order
 
     As a login Admin
     I want to delete an order
@@ -83,7 +83,7 @@ Scenario: delete order
 ```
 
 ``` go
-Scenario: edit user
+Scenario: edit User
 
     As a login Admin
     I want to edit a user
@@ -97,7 +97,7 @@ Scenario: edit user
 ```
 
 ``` go
-Scenario: delete user
+Scenario: delete User
 
     As a login Admin
     I want to delete a user
