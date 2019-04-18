@@ -51,3 +51,13 @@ Feature : Authentification
      And I see "You are now logged in as an admin". notice
      And I see a sidebar appear dedicated for specific admin features
 ```
+```go
+   Scenario : User or Admin sign out
+     As an registered user or admin
+     I want to sign out
+     Because I want to disconnect my session
+     Given access from everywhere to the sign out button
+     When I click on sign-out button
+     Then I'm signed out
+     And I see "You are now disconnected". notice
+```
