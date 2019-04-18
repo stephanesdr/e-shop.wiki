@@ -1,5 +1,8 @@
-Feature: Admin dashboard  
+``` go
+Feature: Admin dashboard 
+``` 
 
+```` go
 Scenario: access dashboard  
 
     As a login Admin  
@@ -9,7 +12,9 @@ Scenario: access dashboard
     And click on profile button  
     And click on a button dashboard  
     Then I'm redirected to dashboard  
+```
 
+``` go
 Scenario: add item  
 
     As a login Admin  
@@ -21,7 +26,9 @@ Scenario: add item
     When I click on "create" button
     Then I'm redirected to the "item_show" page
     And I see "Item added" notice
+```
 
+``` go
 Scenario: edit item  
 
     As a login Admin
@@ -33,7 +40,9 @@ Scenario: edit item
     When I click on "update" button
     Then I'm redirected to the "item_show" page
     And I see "Item updated" notice
+```
 
+``` go
 Scenario: delete item
 
     As a login Admin
@@ -44,7 +53,9 @@ Scenario: delete item
     And I click on "validate" or "cancel" button
     Then I'm redirected to dashboard
     And I see "Item deleted" or "Item not deleted" notice
+```
 
+``` go
 Scenario: edit order
 
     As a login Admin
@@ -56,7 +67,9 @@ Scenario: edit order
     When I click on "update" button
     Then I'm redirected to the "order_show" page
     And I see "Order updated" notice
+```
 
+``` go
 Scenario: delete order
 
     As a login Admin
@@ -67,7 +80,9 @@ Scenario: delete order
     And I click on "validate" or "cancel" button
     Then I'm redirected to dashboard
     And I see "Order deleted" or "Order not deleted" notice
+```
 
+``` go
 Scenario: edit user
 
     As a login Admin
@@ -79,7 +94,9 @@ Scenario: edit user
     When I click on "update" button
     Then I'm redirected to the "order_user" page
     And I see "User updated" notice
+```
 
+``` go
 Scenario: delete user
 
     As a login Admin
@@ -90,3 +107,4 @@ Scenario: delete user
     And I click on "validate" or "cancel" button
     Then I'm redirected to dashboard
     And I see "User deleted" or "User not deleted" notice
+```
