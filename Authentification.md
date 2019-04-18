@@ -1,7 +1,7 @@
 ``` go
 Feature : Authentification
-
-
+```
+``` go
    Scenario : Visitor sign up
      As an unregistered user
      I want to sign up
@@ -12,7 +12,8 @@ Feature : Authentification
      And click on 'Sign up'
      Then I'm logged in
      And I see "You are now logged in". notice
-
+```  
+```go
    Scenario : User Login
      As an registered user
      I want to log in
@@ -23,7 +24,8 @@ Feature : Authentification
      And click on 'Log in'
      Then I'm logged in
      And I see "You are now logged in". notice
-
+```
+```go
    Scenario : User Forgot password
      As an registered user
      I want to log in
@@ -35,7 +37,8 @@ Feature : Authentification
      And enter my email
      And click on "Yes I have forgotten my password"
      Then I should receive an email with a link to reset my password
-
+```
+```go
    Scenario : Admin Login
      As an registered admin
      I want to log in
