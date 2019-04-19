@@ -10,8 +10,12 @@ Feature : Authentification
      When I go on sign-up page
      And enter my username and password and confirmed password
      And click on 'Sign up'
+     And confirm my account with the link I got send in my mails
+     And enter my email and password back
+     And click on 'Log in'
      Then I'm logged in
-     And I see "You are now logged in". notice
+     And I see "You account has been confirmed". notice
+     And I get redirected to a page to edit my profile to add informations
 ```  
 ```go
    Scenario : User Login
