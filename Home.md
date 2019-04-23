@@ -8,7 +8,6 @@
 * [Admin-dashboard](https://github.com/stephanesdr/e-shop/wiki/Admin-dashboard)
 * [Authentification](https://github.com/stephanesdr/e-shop/wiki/Authentification)
 * [Cart-view](https://github.com/stephanesdr/e-shop/wiki/Cart-view)
-* [DataBase-visualization](https://github.com/stephanesdr/e-shop/wiki/DataBase-visualization)
 * [User-&-Visitor-check-products](https://github.com/stephanesdr/e-shop/wiki/User-&-Visitor-check-products)
 * [User-&-Visitor-edit-cart-content](https://github.com/stephanesdr/e-shop/wiki/User-&-Visitor-edit-cart-content)
 * [User-access-its-profile](https://github.com/stephanesdr/e-shop/wiki/User-access-its-profile)
@@ -21,5 +20,5 @@
 
 * [Link 1]()
 
-### DB VISUALIZATION
+### [DataBase Visualization](https://github.com/stephanesdr/e-shop/wiki/DataBase-visualization)
 ![DB](https://user-images.githubusercontent.com/38986273/56368917-aafcf900-61f8-11e9-84b1-f32b86b3bd7a.png)
