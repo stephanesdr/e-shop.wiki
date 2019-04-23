@@ -3,7 +3,7 @@
 ## Team : MargVander, Picasso6, stephanesdr, redcozmo
 
 
-### Index - USER STORIES
+### Index - USER STORIES - SPRINT 1
 
 * [Admin-dashboard](https://github.com/stephanesdr/e-shop/wiki/Admin-dashboard)
 * [Authentification](https://github.com/stephanesdr/e-shop/wiki/Authentification)
@@ -16,6 +16,8 @@
 * [User-buy-cart-content](https://github.com/stephanesdr/e-shop/wiki/User-buy-cart-content)
 * [User-check-its-orders](https://github.com/stephanesdr/e-shop/wiki/User-check-its-orders)
 * [User-edit-his-information](https://github.com/stephanesdr/e-shop/wiki/User-edit-his-information)
+
+### Index - USER STORIES - SPRINT 2
 
 ### DB VISUALIZATION
 ![DB](https://user-images.githubusercontent.com/38986273/56368917-aafcf900-61f8-11e9-84b1-f32b86b3bd7a.png)
