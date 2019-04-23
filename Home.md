@@ -7,6 +7,16 @@
 ### USER STORIES
 
 [Admin dashboard](https://github.com/stephanesdr/e-shop/wiki/Admin-dashboard)
+https://github.com/stephanesdr/e-shop/wiki/Authentification
+https://github.com/stephanesdr/e-shop/wiki/Cart-view
+https://github.com/stephanesdr/e-shop/wiki/DataBase-visualization
+https://github.com/stephanesdr/e-shop/wiki/User-&-Visitor-check-products
+https://github.com/stephanesdr/e-shop/wiki/User-&-Visitor-edit-cart-content
+https://github.com/stephanesdr/e-shop/wiki/User-access-its-profile
+https://github.com/stephanesdr/e-shop/wiki/User-and-Visitors-Add-to-cart
+https://github.com/stephanesdr/e-shop/wiki/User-buy-cart-content
+https://github.com/stephanesdr/e-shop/wiki/User-check-its-orders
+https://github.com/stephanesdr/e-shop/wiki/User-edit-his-information
 
 [DataBase Visualization](https://github.com/stephanesdr/e-shop/wiki/DataBase-visualization)
 
