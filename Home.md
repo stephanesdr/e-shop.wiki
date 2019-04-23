@@ -1,10 +1,9 @@
-# Welcome on Project 1 of THP NEXT session 2
+# Wiki of Project 1 of THP NEXT session 2
 
 ## Team : MargVander, Picasso6, stephanesdr, redcozmo
 
-## Index
 
-### USER STORIES
+### Index - USER STORIES
 
 * [Admin-dashboard](https://github.com/stephanesdr/e-shop/wiki/Admin-dashboard)
 * [Authentification](https://github.com/stephanesdr/e-shop/wiki/Authentification)
