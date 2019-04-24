@@ -6,6 +6,10 @@
 
 https://github.com/stephanesdr/e-shop/wiki/Issues
 
+### Problem solved
+
+https://github.com/stephanesdr/e-shop/wiki/Problem-solved
+
 ### Index - USER STORIES - SPRINT 1
 
 * [Admin-dashboard](https://github.com/stephanesdr/e-shop/wiki/Admin-dashboard)
