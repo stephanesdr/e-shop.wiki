@@ -2,6 +2,9 @@
 
 ## Team : MargVander, Picasso6, stephanesdr, redcozmo
 
+### Issues
+
+https://github.com/stephanesdr/e-shop/wiki/Issues
 
 ### Index - USER STORIES - SPRINT 1
 
