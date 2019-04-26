@@ -2,6 +2,10 @@
 
 ## Team : MargVander, Picasso6, stephanesdr, redcozmo
 
+### Denis review
+
+https://github.com/stephanesdr/e-shop/wiki/Denis_Project-1_review-%231---2019-04-26
+
 ### Issues
 
 https://github.com/stephanesdr/e-shop/wiki/Issues
