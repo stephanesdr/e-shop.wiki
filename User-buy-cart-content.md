@@ -7,6 +7,9 @@ Scenario: User is log in
     I want to make an order
     Because I want to buy the items in my cart
     When I go on my cart page
+    And click on "Go to payement"
+    And get redirected to the payement page
+    And verify and edit my information
     And click on "Buy"
     And enter my credit cart information
     Then my order is created
@@ -20,6 +23,6 @@ Scenario: User is not log in
     I want to make an order
     Because I want to buy the items in my cart
     When I go on my cart page
-    And click on "Buy"
+    And click on "Go to payement"
     Then I get redirected to the Log In page
     And I see "Please log in in order to confirm your order" notice
